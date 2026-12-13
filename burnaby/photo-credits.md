@@ -1,6 +1,6 @@
 # Photo credits — Moving to Burnaby
 
-No photographs are on this preview.
+Photographs on this guide are logged below.
 
 Devin's face is not used. Do not add a headshot, a headshot badge, or a review-star badge. When a real, licensed photo of Burnaby is added later, log it here and in `city.json`. Swap the file. Do not use a portrait of Devin.
 
