@@ -25,3 +25,9 @@ Checked December 3, 2026.
 - Licence: CC BY 2.0 — https://creativecommons.org/licenses/by/2.0/
 - Source: https://commons.wikimedia.org/wiki/File%3ACanada_Line_train_at_Vancouver_City_Centre_Station.jpg
 - What it shows: A Canada Line train at Vancouver City Centre Station.
+
+### stanley-seawall.webp
+- Credit: Dietmar Rabich
+- Licence: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+- Source: https://commons.wikimedia.org/wiki/File:Vancouver_(BC,_Canada),_Stanley_Park,_Stanley_Park_Seawall_Path_--_2022_--_2056.jpg
+- What it shows: The seawall path in Stanley Park, Vancouver, with the downtown skyline and Canada Place across the harbour.

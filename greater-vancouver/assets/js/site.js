@@ -54,9 +54,8 @@
   if (mapEl && mapData && window.L) {
     var places = JSON.parse(mapData.textContent);
     var map = L.map(mapEl, { scrollWheelZoom: false }).setView([49.23, -122.9], 10);
-    L.tileLayer("https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png", {
-      attribution: "&copy; OpenStreetMap &copy; CARTO",
-      subdomains: "abcd",
+    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      attribution: "&copy; OpenStreetMap contributors",
       maxZoom: 19
     }).addTo(map);
     var card = document.getElementById("region-card");
@@ -76,7 +75,9 @@
         cardPhoto.innerHTML = '<div class="map-photo-slot">Photo slot</div>';
       }
     }
+    var bounds = [];
     places.forEach(function (place) {
+      bounds.push([place.lat, place.lng]);
       var marker = L.circleMarker([place.lat, place.lng], {
         radius: 9,
         color: "#10243f",
@@ -84,8 +85,13 @@
         fillColor: "#1a4e86",
         fillOpacity: 0.95
       }).addTo(map);
+      var dir = "top";
+      if (place.name === "Port Moody" || place.name === "Pitt Meadows" || place.name === "Burnaby") dir = "left";
+      if (place.name === "Coquitlam" || place.name === "Maple Ridge" || place.name === "New Westminster") dir = "right";
+      marker.bindTooltip(place.name, { permanent: true, direction: dir, className: "pin-label", offset: [0, -6] });
       marker.on("click", function () { showPlace(place); });
     });
+    if (bounds.length) map.fitBounds(bounds, { padding: [40, 40] });
     if (places.length) showPlace(places[0]);
   }
 

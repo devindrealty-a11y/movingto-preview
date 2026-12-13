@@ -39,3 +39,15 @@ Checked December 3, 2026.
 - Licence: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
 - Source: https://commons.wikimedia.org/wiki/File%3AView_from_Rocky_Point%2C_February_14%2C_2026.jpg
 - What it shows: A view across the inlet from Rocky Point Park.
+
+### white-pine.webp
+- Credit: Dennis Sylvester Hurd
+- Licence: CC0 — https://creativecommons.org/publicdomain/zero/1.0/
+- Source: https://commons.wikimedia.org/wiki/File:White_Pine_Beach_in_February_(100964010).jpg
+- What it shows: White Pine Beach at Sasamat Lake, in Belcarra, with evergreen forest along the shore.
+
+### buntzen-lake.webp
+- Credit: Dennis Sylvester Hurd
+- Licence: CC0 — https://creativecommons.org/publicdomain/zero/1.0/
+- Source: https://commons.wikimedia.org/wiki/File:Buntzen_in_February_03_04_(100952711).jpg
+- What it shows: Buntzen Lake in Anmore, with forested mountains around the water.
