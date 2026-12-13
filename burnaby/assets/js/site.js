@@ -70,10 +70,46 @@
       cardLink.href = place.href;
       cardLink.textContent = "Open " + place.name;
       if (place.photo) {
-        cardPhoto.innerHTML = '<img src="assets/img/' + place.photo + '" alt="' + place.alt.replace(/"/g, "") + '">';
+        var cap = place.caption ? '<p class="shot-cap">' + place.caption + "</p>" : "";
+        cardPhoto.innerHTML = '<img src="assets/img/' + place.photo + '" alt="' + place.alt.replace(/"/g, "") + '">' + cap;
       } else {
-        cardPhoto.innerHTML = '<div class="map-photo-slot">Photo slot</div>';
+        cardPhoto.innerHTML = "";
       }
+    }
+    var labelSpec = {
+      "North Shore": { dir: "top", offset: [0, -12] },
+      "Vancouver": { dir: "left", offset: [-10, 0] },
+      "Burnaby": { dir: "left", offset: [-10, 10] },
+      "Richmond": { dir: "left", offset: [-10, 0] },
+      "New Westminster": { dir: "left", offset: [-12, -8] },
+      "Surrey": { dir: "right", offset: [12, 8] },
+      "Port Moody": { dir: "top", offset: [-28, -14] },
+      "Coquitlam": { dir: "right", offset: [14, -8] },
+      "Port Coquitlam": { dir: "bottom", offset: [18, 12] },
+      "Pitt Meadows": { dir: "top", offset: [0, -12] },
+      "Maple Ridge": { dir: "right", offset: [12, 0] },
+      "Langley": { dir: "bottom", offset: [0, 10] }
+    };
+    var markers = [];
+    function bindLabel(marker, place) {
+      var spec = labelSpec[place.name] || { dir: "top", offset: [0, -8] };
+      marker.bindTooltip(place.name, {
+        permanent: false,
+        direction: spec.dir,
+        className: "pin-label",
+        offset: spec.offset,
+        opacity: 1
+      });
+    }
+    function refreshLabels() {
+      var show = map.getZoom() >= 12;
+      markers.forEach(function (item) {
+        var tip = item.marker.getTooltip();
+        if (!tip) return;
+        tip.options.permanent = show;
+        if (show) item.marker.openTooltip();
+        else item.marker.closeTooltip();
+      });
     }
     var bounds = [];
     places.forEach(function (place) {
@@ -85,13 +121,13 @@
         fillColor: "#1a4e86",
         fillOpacity: 0.95
       }).addTo(map);
-      var dir = "top";
-      if (place.name === "Port Moody" || place.name === "Pitt Meadows" || place.name === "Burnaby") dir = "left";
-      if (place.name === "Coquitlam" || place.name === "Maple Ridge" || place.name === "New Westminster") dir = "right";
-      marker.bindTooltip(place.name, { permanent: true, direction: dir, className: "pin-label", offset: [0, -6] });
       marker.on("click", function () { showPlace(place); });
+      markers.push({ marker: marker, place: place });
     });
-    if (bounds.length) map.fitBounds(bounds, { padding: [40, 40] });
+    markers.forEach(function (item) { bindLabel(item.marker, item.place); });
+    map.on("zoomend", refreshLabels);
+    if (bounds.length) map.fitBounds(bounds, { padding: [36, 36] });
+    refreshLabels();
     if (places.length) showPlace(places[0]);
   }
 

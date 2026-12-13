@@ -1,8 +1,6 @@
 # Photo credits — Moving to Greater Vancouver
 
-The map and the aerial row use the stills already listed below. No aerial video file is published. Devin can replace the stills with his own footage later.
-
-No photographs are on this hub preview. No photo of Devin is used. City photos stay on the city guides.
+No photo of Devin is used. Each file below is a photograph of the place named in the caption.
 
 Checked December 3, 2026.
 
@@ -31,3 +29,69 @@ Checked December 3, 2026.
 - Licence: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
 - Source: https://commons.wikimedia.org/wiki/File:Vancouver_(BC,_Canada),_Stanley_Park,_Stanley_Park_Seawall_Path_--_2022_--_2056.jpg
 - What it shows: The seawall path in Stanley Park, Vancouver, with the downtown skyline and Canada Place across the harbour.
+
+### deer-lake.webp
+- Credit: Flying Penguin at English Wikipedia
+- Licence: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+- Source: https://commons.wikimedia.org/wiki/File:Deer_Lake_in_Burnaby.JPG
+- What it shows: Deer Lake in Burnaby, with trees along the shore.
+
+### metrotown.webp
+- Credit: Zacharycmango
+- Licence: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+- Source: https://commons.wikimedia.org/wiki/File:Burnaby_Metrotown_skyline.jpg
+- What it shows: Apartment towers at Metrotown in Burnaby.
+
+### lafarge-lights.webp
+- Credit: GoToVan
+- Licence: CC BY 2.0 — https://creativecommons.org/licenses/by/2.0/
+- Source: https://commons.wikimedia.org/wiki/File:Lights_at_Lafarge_in_Coquitlam,_Canada.jpg
+- What it shows: Lafarge Lake in Coquitlam at night, with holiday lights on the path.
+
+### rocky-point.webp
+- Credit: Jeff Macleod
+- Licence: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+- Source: https://commons.wikimedia.org/wiki/File:Rocky_Point_Park_(192728565).jpeg
+- What it shows: Evening at Rocky Point Park, Port Moody.
+
+### minnekhada.webp
+- Credit: Colin W
+- Licence: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+- Source: https://commons.wikimedia.org/wiki/File:Minnekhada_Regional_Park,_Port_Coquitlam_-_panoramio.jpg
+- What it shows: Minnekhada Regional Park in Port Coquitlam.
+
+### newwest-quay.webp
+- Credit: Jerry Meaden
+- Licence: CC BY 2.0 — https://creativecommons.org/licenses/by/2.0/
+- Source: https://commons.wikimedia.org/wiki/File:Skybridge_at_the_New_Westminster_Quay_Pier_(15366356289).jpg
+- What it shows: The SkyBridge from the New Westminster Quay.
+
+### steveston.webp
+- Credit: Grok2332
+- Licence: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+- Source: https://commons.wikimedia.org/wiki/File:Steveston_-_Richmond_BC.jpg
+- What it shows: The Fraser River shore at Steveston, Richmond.
+
+### holland-park.webp
+- Credit: Clee7903
+- Licence: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+- Source: https://commons.wikimedia.org/wiki/File:Holland_Park,_Surrey_BC.jpg
+- What it shows: Holland Park in Surrey City Centre.
+
+### fort-langley.webp
+- Credit: Sunray
+- Licence: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+- Source: https://commons.wikimedia.org/wiki/File:Fort_Langley_Community_Hall.jpg
+- What it shows: Fort Langley Community Hall at 9167 Glover Road.
+
+### haney-place.webp
+- Credit: Northwest
+- Licence: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+- Source: https://commons.wikimedia.org/wiki/File:Haney_Place_Exchange.jpg
+- What it shows: Haney Place Exchange in Maple Ridge.
+
+### pitt-fields.webp
+- Credit: Quant08
+- Licence: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+- Source: https://commons.wikimedia.org/wiki/File:Pitt_Meadows_blueberry_farms.jpg
+- What it shows: Blueberry fields in Pitt Meadows.
