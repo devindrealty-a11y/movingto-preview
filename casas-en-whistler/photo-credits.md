@@ -1,6 +1,6 @@
 # Créditos de las fotos — Casas en Whistler
 
-Fotografías reales de Whistler, de Wikimedia Commons. Ninguna está generada por computadora. Ninguna es un anuncio ni la foto de una propiedad en venta. Ninguna es un retrato de Devin Desaulniers. Cada archivo se redimensionó a WebP. No hay otro retoque.
+Fotografías reales de Whistler, de Wikimedia Commons. Ninguna está generada por computadora. Ninguna es un anuncio ni la foto de una propiedad en venta. Ninguna es un retrato del licenciatario. Cada archivo se redimensionó a WebP. No hay otro retoque.
 
 Revisado el 13 de diciembre de 2026.
 
