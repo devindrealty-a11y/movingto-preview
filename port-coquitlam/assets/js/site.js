@@ -51,6 +51,8 @@
 
   document.querySelectorAll("form.guide-form").forEach(function (form) {
     form.addEventListener("submit", function (event) {
+      var action = form.getAttribute("action") || "";
+      if (action.indexOf("formsubmit.co") !== -1) return;
       event.preventDefault();
       var status = form.querySelector(".form-status");
       var endpoint = (form.getAttribute("data-endpoint") || "").trim();
