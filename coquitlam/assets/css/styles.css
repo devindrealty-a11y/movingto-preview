@@ -514,3 +514,16 @@ body[data-layout="atlas"] .photo-row { grid-template-columns: 1fr; padding-top: 
 @media (min-width: 800px) { .quote-slots { grid-template-columns: 1fr 1fr 1fr; } }
 .quote-slot { margin: 0; padding: 14px 16px; background: #fff; border: 1px dashed var(--line-strong); border-radius: var(--radius-sm); }
 .map-frame { width: 100%; height: 280px; border: 0; border-radius: var(--radius); background: #d5dbe3; }
+.map-layout { display: grid; gap: 16px; }
+@media (min-width: 860px) { .map-layout { grid-template-columns: 1.4fr .8fr; align-items: stretch; } }
+#region-map { height: 420px; min-height: 280px; border-radius: var(--radius); background: #d5dbe3; }
+@media (max-width: 699px) { #region-map { height: 320px; } }
+.region-card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 14px; }
+.region-card img, .map-fallback img, .aerial-card img, .aerial-slot img { width: 100%; height: 160px; object-fit: cover; aspect-ratio: auto; min-height: 0; }
+.map-photo-slot { display: grid; place-items: center; height: 120px; background: #e6ebf1; color: var(--muted); font-weight: 700; }
+.map-fallback-list, .aerial-row { display: grid; gap: 12px; }
+@media (min-width: 700px) { .map-fallback-list, .aerial-row { grid-template-columns: 1fr 1fr; } }
+.map-fallback, .aerial-card { display: grid; gap: 8px; padding: 12px; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); text-decoration: none; color: inherit; position: relative; }
+.aerial-slot { position: relative; margin: 0; }
+.aerial-play { position: absolute; left: 16px; bottom: 48px; background: #10243f; color: #fff; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; font-size: .75rem; padding: 8px 12px; border-radius: 999px; }
+.aerial-card .aerial-play { position: static; width: max-content; }

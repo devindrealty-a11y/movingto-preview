@@ -49,6 +49,46 @@
     });
   });
 
+  var mapEl = document.getElementById("region-map");
+  var mapData = document.getElementById("region-map-data");
+  if (mapEl && mapData && window.L) {
+    var places = JSON.parse(mapData.textContent);
+    var map = L.map(mapEl, { scrollWheelZoom: false }).setView([49.23, -122.9], 10);
+    L.tileLayer("https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png", {
+      attribution: "&copy; OpenStreetMap &copy; CARTO",
+      subdomains: "abcd",
+      maxZoom: 19
+    }).addTo(map);
+    var card = document.getElementById("region-card");
+    var cardPhoto = document.getElementById("region-card-photo");
+    var cardName = document.getElementById("region-card-name");
+    var cardLine = document.getElementById("region-card-line");
+    var cardLink = document.getElementById("region-card-link");
+    function showPlace(place) {
+      card.hidden = false;
+      cardName.textContent = place.name;
+      cardLine.textContent = place.line;
+      cardLink.href = place.href;
+      cardLink.textContent = "Open " + place.name;
+      if (place.photo) {
+        cardPhoto.innerHTML = '<img src="assets/img/' + place.photo + '" alt="' + place.alt.replace(/"/g, "") + '">';
+      } else {
+        cardPhoto.innerHTML = '<div class="map-photo-slot">Photo slot</div>';
+      }
+    }
+    places.forEach(function (place) {
+      var marker = L.circleMarker([place.lat, place.lng], {
+        radius: 9,
+        color: "#10243f",
+        weight: 2,
+        fillColor: "#1a4e86",
+        fillOpacity: 0.95
+      }).addTo(map);
+      marker.on("click", function () { showPlace(place); });
+    });
+    if (places.length) showPlace(places[0]);
+  }
+
   document.querySelectorAll("form.guide-form").forEach(function (form) {
     form.addEventListener("submit", function (event) {
       var action = form.getAttribute("action") || "";

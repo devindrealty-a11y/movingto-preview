@@ -1,5 +1,7 @@
 # Photo credits — Moving to Greater Vancouver
 
+The map and the aerial row use the stills already listed below. No aerial video file is published. Devin can replace the stills with his own footage later.
+
 No photographs are on this hub preview. No photo of Devin is used. City photos stay on the city guides.
 
 Checked December 3, 2026.
