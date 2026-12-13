@@ -1,5 +1,2 @@
 User-agent: *
-Allow: /
-Disallow: /thank-you.html
-
-Sitemap: https://morarvancouver.ca/sitemap.xml
+Disallow: /

@@ -76,58 +76,44 @@
         cardPhoto.innerHTML = "";
       }
     }
-    var labelSpec = {
-      "North Shore": { dir: "top", offset: [0, -12] },
-      "Vancouver": { dir: "left", offset: [-10, 0] },
-      "Burnaby": { dir: "left", offset: [-10, 10] },
-      "Richmond": { dir: "left", offset: [-10, 0] },
-      "New Westminster": { dir: "left", offset: [-12, -8] },
-      "Surrey": { dir: "right", offset: [12, 8] },
-      "Port Moody": { dir: "top", offset: [-28, -14] },
-      "Coquitlam": { dir: "right", offset: [14, -8] },
-      "Port Coquitlam": { dir: "bottom", offset: [18, 12] },
-      "Pitt Meadows": { dir: "top", offset: [0, -12] },
-      "Maple Ridge": { dir: "right", offset: [12, 0] },
-      "Langley": { dir: "bottom", offset: [0, 10] }
+    var nudge = {
+      "Vancouver": [-10, -4],
+      "Burnaby": [0, -18],
+      "New Westminster": [-24, 22],
+      "Port Moody": [-24, -22],
+      "Coquitlam": [28, -8],
+      "Port Coquitlam": [-30, 6],
+      "Surrey": [24, 12],
+      "Pitt Meadows": [10, 24],
+      "Maple Ridge": [18, -10],
+      "Richmond": [-12, 10],
+      "Langley": [0, 16],
+      "North Shore": [0, -10]
     };
-    var markers = [];
-    function bindLabel(marker, place) {
-      var spec = labelSpec[place.name] || { dir: "top", offset: [0, -8] };
+    var bounds = [];
+    places.forEach(function (place, index) {
+      bounds.push([place.lat, place.lng]);
+      var shift = nudge[place.name] || [0, 0];
+      var marker = L.marker([place.lat, place.lng], {
+        icon: L.divIcon({
+          className: "pin-num",
+          html: "<span>" + (index + 1) + "</span>",
+          iconSize: [22, 22],
+          iconAnchor: [11 - shift[0], 11 - shift[1]]
+        }),
+        keyboard: true,
+        title: place.name
+      }).addTo(map);
       marker.bindTooltip(place.name, {
         permanent: false,
-        direction: spec.dir,
+        direction: "top",
         className: "pin-label",
-        offset: spec.offset,
+        offset: [0, -12],
         opacity: 1
       });
-    }
-    function refreshLabels() {
-      var show = map.getZoom() >= 12;
-      markers.forEach(function (item) {
-        var tip = item.marker.getTooltip();
-        if (!tip) return;
-        tip.options.permanent = show;
-        if (show) item.marker.openTooltip();
-        else item.marker.closeTooltip();
-      });
-    }
-    var bounds = [];
-    places.forEach(function (place) {
-      bounds.push([place.lat, place.lng]);
-      var marker = L.circleMarker([place.lat, place.lng], {
-        radius: 9,
-        color: "#10243f",
-        weight: 2,
-        fillColor: "#1a4e86",
-        fillOpacity: 0.95
-      }).addTo(map);
       marker.on("click", function () { showPlace(place); });
-      markers.push({ marker: marker, place: place });
     });
-    markers.forEach(function (item) { bindLabel(item.marker, item.place); });
-    map.on("zoomend", refreshLabels);
-    if (bounds.length) map.fitBounds(bounds, { padding: [36, 36] });
-    refreshLabels();
+    if (bounds.length) map.fitBounds(bounds, { padding: [28, 28] });
     if (places.length) showPlace(places[0]);
   }
 

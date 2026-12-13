@@ -518,13 +518,19 @@ body[data-layout="atlas"] .photo-row { grid-template-columns: 1fr; padding-top: 
 .quote-slot { margin: 0; padding: 14px 16px; background: #fff; border: 1px dashed var(--line-strong); border-radius: var(--radius-sm); }
 .map-frame { width: 100%; height: 280px; border: 0; border-radius: var(--radius); background: #d5dbe3; }
 .map-layout { display: grid; gap: 16px; }
+.map-column { display: grid; align-content: start; gap: 10px; }
 @media (min-width: 860px) { .map-layout { grid-template-columns: 1.4fr .8fr; align-items: stretch; } }
 #region-map { height: 520px; min-height: 320px; border-radius: var(--radius); background: #d5dbe3; }
 .stat-row { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); margin: 0 0 1.2em; }
 .stat-card { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 12px 14px; }
 .stat-value { margin: 0; font-family: var(--font-head); font-weight: 750; color: var(--ink); }
-.pin-label { background: #10243f; color: #fff; border: 0; border-radius: 4px; font-weight: 700; font-size: 11px; padding: 2px 6px; white-space: nowrap; box-shadow: 0 1px 2px rgba(0,0,0,.35); pointer-events: none; }
+.leaflet-div-icon.pin-num { background: #10243f; color: #fff; border: 2px solid #fff; border-radius: 50%; width: 22px; height: 22px; display: grid; place-items: center; font-weight: 800; font-size: 11px; line-height: 1; box-shadow: 0 1px 2px rgba(0,0,0,.4); }
+.pin-num span { pointer-events: none; }
+.pin-label { background: #10243f; color: #fff; border: 0; border-radius: 4px; font-weight: 700; font-size: 12px; padding: 3px 7px; white-space: nowrap; box-shadow: 0 1px 2px rgba(0,0,0,.35); }
 .pin-label::before { display: none; }
+.map-legend { display: flex; flex-wrap: wrap; gap: 8px 14px; margin: 12px 0 0; padding: 0; list-style: none; }
+.map-legend a { display: inline-flex; align-items: center; gap: 6px; color: inherit; text-decoration: none; font-weight: 650; }
+.map-legend a span { display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: #10243f; color: #fff; font-size: 11px; font-weight: 800; }
 .shot-cap { margin: 8px 0 0; color: var(--muted); font-size: .85rem; line-height: 1.35; }
 @media (max-width: 699px) { #region-map { height: 320px; } }
 .region-card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 14px; }
