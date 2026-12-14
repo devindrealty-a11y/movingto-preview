@@ -70,28 +70,50 @@
       cardLink.href = place.href;
       cardLink.textContent = "Open " + place.name;
       if (place.photo) {
-        cardPhoto.innerHTML = '<img src="assets/img/' + place.photo + '" alt="' + place.alt.replace(/"/g, "") + '">';
+        var cap = place.caption ? '<p class="shot-cap">' + place.caption + "</p>" : "";
+        cardPhoto.innerHTML = '<img src="assets/img/' + place.photo + '" alt="' + place.alt.replace(/"/g, "") + '">' + cap;
       } else {
-        cardPhoto.innerHTML = '<div class="map-photo-slot">Photo slot</div>';
+        cardPhoto.innerHTML = "";
       }
     }
+    var nudge = {
+      "Vancouver": [-10, -4],
+      "Burnaby": [0, -18],
+      "New Westminster": [-24, 22],
+      "Port Moody": [-24, -22],
+      "Coquitlam": [28, -8],
+      "Port Coquitlam": [-30, 6],
+      "Surrey": [24, 12],
+      "Pitt Meadows": [10, 24],
+      "Maple Ridge": [18, -10],
+      "Richmond": [-12, 10],
+      "Langley": [0, 16],
+      "North Shore": [0, -10]
+    };
     var bounds = [];
-    places.forEach(function (place) {
+    places.forEach(function (place, index) {
       bounds.push([place.lat, place.lng]);
-      var marker = L.circleMarker([place.lat, place.lng], {
-        radius: 9,
-        color: "#10243f",
-        weight: 2,
-        fillColor: "#1a4e86",
-        fillOpacity: 0.95
+      var shift = nudge[place.name] || [0, 0];
+      var marker = L.marker([place.lat, place.lng], {
+        icon: L.divIcon({
+          className: "pin-num",
+          html: "<span>" + (index + 1) + "</span>",
+          iconSize: [22, 22],
+          iconAnchor: [11 - shift[0], 11 - shift[1]]
+        }),
+        keyboard: true,
+        title: place.name
       }).addTo(map);
-      var dir = "top";
-      if (place.name === "Port Moody" || place.name === "Pitt Meadows" || place.name === "Burnaby") dir = "left";
-      if (place.name === "Coquitlam" || place.name === "Maple Ridge" || place.name === "New Westminster") dir = "right";
-      marker.bindTooltip(place.name, { permanent: true, direction: dir, className: "pin-label", offset: [0, -6] });
+      marker.bindTooltip(place.name, {
+        permanent: false,
+        direction: "top",
+        className: "pin-label",
+        offset: [0, -12],
+        opacity: 1
+      });
       marker.on("click", function () { showPlace(place); });
     });
-    if (bounds.length) map.fitBounds(bounds, { padding: [40, 40] });
+    if (bounds.length) map.fitBounds(bounds, { padding: [28, 28] });
     if (places.length) showPlace(places[0]);
   }
 

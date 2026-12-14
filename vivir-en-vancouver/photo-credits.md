@@ -1,6 +1,6 @@
 # Créditos de las fotos — Vivir en Vancouver
 
-Fotografías reales de Wikimedia Commons. Ninguna es un retrato del licenciatario. Ninguna es la foto de un anuncio. Cada archivo se redimensionó a WebP. No hay otro retoque.
+Fotografías reales de Wikimedia Commons, redimensionadas a WebP.
 
 Revisado el 13 de diciembre de 2026.
 
