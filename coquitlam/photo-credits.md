@@ -98,3 +98,25 @@ No Unsplash or Pexels photos are in this preview. No photo of Devin is in this p
 - Licence: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
 - Source: https://commons.wikimedia.org/wiki/File%3AClouds_over_Coquitlam%2C_March_8_2019_%283%29.jpeg
 - What it shows: Clouds over houses and trees in Coquitlam.
+
+## Devin's photographs
+
+### blue-mountain-park.webp
+- Credit: Devin Desaulniers
+- What it shows: Blue Mountain Park, Coquitlam.
+
+### coquitlam-1.webp
+- Credit: Devin Desaulniers
+- What it shows: Coquitlam. The lake in this frame is not named yet.
+
+### coquitlam-2.webp
+- Credit: Devin Desaulniers
+- What it shows: Coquitlam. The lake in this frame is not named yet.
+
+### coquitlam-3.webp
+- Credit: Devin Desaulniers
+- What it shows: Coquitlam. The lake in this frame is not named yet.
+
+### coquitlam-4.webp
+- Credit: Devin Desaulniers
+- What it shows: Coquitlam. The lake in this frame is not named yet.

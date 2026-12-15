@@ -1,2 +1,5 @@
 User-agent: *
-Disallow: /
+Allow: /
+Disallow: /thank-you.html
+
+Sitemap: https://movingtoportmoody.com/sitemap.xml

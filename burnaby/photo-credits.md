@@ -2,7 +2,7 @@
 
 Photographs on this guide are logged below.
 
-Devin's face is not used. Do not add a headshot, a headshot badge, or a review-star badge. When a real, licensed photo of Burnaby is added later, log it here and in `city.json`. Swap the file. Do not use a portrait of Devin.
+Photographs Devin took are credited to him below. A separate headshot for the Meet Devin page is still to come.
 
 Checked December 3, 2026. Source copy is the Relocating to Burnaby page from the main-site preview (website pull request 88). The humanized draft file was not in this workspace.
 
@@ -43,3 +43,21 @@ Checked December 3, 2026. Source copy is the Relocating to Burnaby page from the
 - Licence: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
 - Source: https://commons.wikimedia.org/wiki/File:Burnaby_at_Sunset.jpg
 - What it shows: Burnaby at sunset, with the sky over the city.
+
+## Devin's photographs
+
+### burnaby-lake-boardwalk.webp
+- Credit: Devin Desaulniers
+- What it shows: Burnaby Lake, Burnaby.
+
+### burnaby-lake-marsh.webp
+- Credit: Devin Desaulniers
+- What it shows: Burnaby Lake, Burnaby, with Metrotown towers beyond the marsh.
+
+### burnaby-lake-birds.webp
+- Credit: Devin Desaulniers
+- What it shows: Burnaby Lake, Burnaby. Devin is in the frame, feeding birds.
+
+### burnaby-park.webp
+- Credit: Devin Desaulniers
+- What it shows: Burnaby. The park in this frame is not named yet.

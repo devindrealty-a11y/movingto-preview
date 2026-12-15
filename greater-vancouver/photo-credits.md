@@ -95,3 +95,29 @@ Checked December 3, 2026.
 - Licence: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
 - Source: https://commons.wikimedia.org/wiki/File:Pitt_Meadows_blueberry_farms.jpg
 - What it shows: Blueberry fields in Pitt Meadows.
+
+## Devin's photographs
+
+### false-creek.webp
+- Credit: Devin Desaulniers
+- What it shows: The Vancouver skyline over False Creek.
+
+### smithe-street.webp
+- Credit: Devin Desaulniers
+- What it shows: Downtown Vancouver on Smithe Street, with the North Shore mountains.
+
+### north-shore-mountains.webp
+- Credit: Devin Desaulniers
+- What it shows: The North Shore mountains.
+
+### gv-mountain-lake.webp
+- Credit: Devin Desaulniers
+- What it shows: Greater Vancouver. The lake in this frame is not named yet.
+
+### gv-forest-lake.webp
+- Credit: Devin Desaulniers
+- What it shows: Greater Vancouver. The lake in this frame is not named yet.
+
+### devin-event.webp
+- Credit: Devin Desaulniers
+- What it shows: Devin Desaulniers, cropped from an event photo. Used on the Meet Devin page.
