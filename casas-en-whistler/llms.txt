@@ -1,8 +1,8 @@
 # Casas en Whistler
 
-> Axford Real Estate, 2326 Clarke St, Port Moody BC V3H 1Y8. Office 778-355-0116.
+> Victor Kuri, REALTOR®, Axford Real Estate, 2326 Clarke St, Port Moody BC V3H 1Y8. Office 778-355-0116. Licensee phone 604-754-1103. Email victor@axfordrealestate.ca.
 
 Language: es-MX. Domain: casasenwhistler.ca.
 This is an independent relocation guide. It is not a city website.
-No property listings are published. No headshot is used unless a real photo is supplied later.
+No property listings are published. The colour headshot is assets/img/victor-kuri.webp. assets/img/victor-kuri-bw.webp is the unused black-and-white file. The homepage place photo is the photos.json hero id "christmas-lights".
 The guide form emails the English Greater Vancouver renter guide. A translation of that PDF is not ready.

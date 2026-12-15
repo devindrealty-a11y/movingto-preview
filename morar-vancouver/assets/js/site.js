@@ -156,7 +156,7 @@
           if (status) {
             status.hidden = false;
             status.className = "form-status show error";
-            status.textContent = "The form could not be sent. Nothing left this page. You can email devin@axfordrealestate.ca instead.";
+            status.textContent = "O formulário não foi enviado. Nada saiu desta página. Você pode escrever para victor@axfordrealestate.ca.";
           }
         });
     });

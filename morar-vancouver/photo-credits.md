@@ -1,6 +1,6 @@
 # Créditos das fotos — Morar em Vancouver
 
-Fotografias reais do Wikimedia Commons. Nenhuma é um retrato de Devin Desaulniers. Nenhuma é foto de anúncio. Cada arquivo foi redimensionado para WebP. Não houve outro retoque.
+Fotografias reais do Wikimedia Commons, redimensionadas para WebP. Nenhuma é foto de anúncio.
 
 Revisado em 13 de dezembro de 2026.
 
