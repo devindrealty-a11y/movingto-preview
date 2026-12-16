@@ -1,6 +1,6 @@
 # Photo credits — Moving to Port Moody
 
-No photo of Devin is used. Both pictures are of Rocky Point Park and are licensed for reuse. Each file was resized and saved as WebP.
+Photographs on this guide are logged below. Photos of Devin are on the Meet Devin page. Barnet Marine Park is along the Barnet Highway.
 
 Checked December 3, 2026.
 
@@ -51,3 +51,41 @@ Checked December 3, 2026.
 - Licence: CC0 — https://creativecommons.org/publicdomain/zero/1.0/
 - Source: https://commons.wikimedia.org/wiki/File:Buntzen_in_February_03_04_(100952711).jpg
 - What it shows: Buntzen Lake in Anmore, with forested mountains around the water.
+
+## Meet Devin photographs
+
+### barnet-marine-park.webp
+- Credit: Devin Desaulniers
+- What it shows: A gravel shore and calm water at Barnet Marine Park, with forested hills across the inlet.
+- Caption on the page: Barnet Marine Park, along the Barnet Highway
+- Where: this guide's home page.
+
+### headshot-axford.webp
+- Credit: Devin Desaulniers
+- What it shows: Devin Desaulniers in front of the Axford Real Estate logo.
+- Caption on the page: Devin at Axford Real Estate
+- Where: Meet Devin page (portrait).
+
+### games-night-2.webp
+- Credit: Devin Desaulniers
+- What it shows: A board game laid out on a table, with cards, dice, and small figures.
+- Caption on the page: Avid board game person
+- Where: Meet Devin page (offclock).
+
+### cat-desk.webp
+- Credit: Devin Desaulniers
+- What it shows: A tabby cat standing on a kitchen counter beside an open laptop.
+- Caption on the page: My cat, my favourite office coworker
+- Where: Meet Devin page (offclock).
+
+### hike-lake-rock.webp
+- Credit: Devin Desaulniers
+- What it shows: Devin Desaulniers standing on a rock above a clear green lake, with forested mountains behind.
+- Caption on the page: I've done a lot of hikes around BC
+- Where: Meet Devin page (offclock).
+
+### coffee-nemesis.webp
+- Credit: Devin Desaulniers
+- What it shows: A cafe with a long wooden table, pendant lights, and a service counter.
+- Caption on the page: Big coffee advocate
+- Where: Meet Devin page (offclock).

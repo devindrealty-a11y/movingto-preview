@@ -1,6 +1,6 @@
 # Photo credits — Moving to Greater Vancouver
 
-No photo of Devin is used. Each file below is a photograph of the place named in the caption.
+Place photos are credited below. Photos of Devin are on the Meet Devin page.
 
 Checked December 3, 2026.
 
@@ -121,3 +121,35 @@ Checked December 3, 2026.
 ### devin-event.webp
 - Credit: Devin Desaulniers
 - What it shows: Devin Desaulniers, cropped from an event photo. Used on the Meet Devin page.
+
+## Meet Devin photographs
+
+### devin-event.webp
+- Credit: Devin Desaulniers
+- What it shows: Devin Desaulniers at an event.
+- Caption on the page: Devin Desaulniers
+- Where: Meet Devin page (portrait).
+
+### games-night-2.webp
+- Credit: Devin Desaulniers
+- What it shows: A board game laid out on a table, with cards, dice, and small figures.
+- Caption on the page: Avid board game person
+- Where: Meet Devin page (offclock).
+
+### cat-desk.webp
+- Credit: Devin Desaulniers
+- What it shows: A tabby cat standing on a kitchen counter beside an open laptop.
+- Caption on the page: My cat, my favourite office coworker
+- Where: Meet Devin page (offclock).
+
+### hike-turquoise-lake.webp
+- Credit: Devin Desaulniers
+- What it shows: A turquoise lake beside a rocky trail and evergreen forest.
+- Caption on the page: I've done a lot of hikes around BC
+- Where: Meet Devin page (offclock).
+
+### coffee-nemesis.webp
+- Credit: Devin Desaulniers
+- What it shows: A cafe with a long wooden table, pendant lights, and a service counter.
+- Caption on the page: Big coffee advocate
+- Where: Meet Devin page (offclock).

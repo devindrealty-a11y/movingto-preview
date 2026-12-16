@@ -2,7 +2,7 @@
 
 Photographs on this guide are logged below.
 
-Photographs Devin took are credited to him below. A separate headshot for the Meet Devin page is still to come.
+Photographs Devin took are credited to him below. His Meet Devin portrait and off-the-clock photos are logged at the end of this file.
 
 Checked December 3, 2026. Source copy is the Relocating to Burnaby page from the main-site preview (website pull request 88). The humanized draft file was not in this workspace.
 
@@ -61,3 +61,35 @@ Checked December 3, 2026. Source copy is the Relocating to Burnaby page from the
 ### burnaby-park.webp
 - Credit: Devin Desaulniers
 - What it shows: Burnaby. The park in this frame is not named yet.
+
+## Meet Devin photographs
+
+### headshot-kitchen.webp
+- Credit: Devin Desaulniers
+- What it shows: Devin Desaulniers in a black shirt, standing in a kitchen.
+- Caption on the page: Devin Desaulniers, Real Estate Associate at Axford Real Estate
+- Where: Meet Devin page (portrait).
+
+### games-night-2.webp
+- Credit: Devin Desaulniers
+- What it shows: A board game laid out on a table, with cards, dice, and small figures.
+- Caption on the page: Avid board game person
+- Where: Meet Devin page (offclock).
+
+### cat-desk.webp
+- Credit: Devin Desaulniers
+- What it shows: A tabby cat standing on a kitchen counter beside an open laptop.
+- Caption on the page: My cat, my favourite office coworker
+- Where: Meet Devin page (offclock).
+
+### hike-coast-boulder.webp
+- Credit: Devin Desaulniers
+- What it shows: Devin Desaulniers sitting on a boulder among wind-shaped evergreen trees.
+- Caption on the page: I've done a lot of hikes around BC
+- Where: Meet Devin page (offclock).
+
+### coffee-nemesis.webp
+- Credit: Devin Desaulniers
+- What it shows: A cafe with a long wooden table, pendant lights, and a service counter.
+- Caption on the page: Big coffee advocate
+- Where: Meet Devin page (offclock).

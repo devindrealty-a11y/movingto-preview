@@ -53,7 +53,7 @@ Checked December 2, 2026.
 
 ## Not used
 
-No Unsplash or Pexels photos are in this preview. No photo of Devin is in this preview. Empty video slots do not use a poster image yet.
+No Unsplash or Pexels photos are in this preview. Empty video slots do not use a poster image yet. Photos of Devin are on the Meet Devin page and are logged below.
 
 ## Added for the palette pass
 
@@ -120,3 +120,35 @@ No Unsplash or Pexels photos are in this preview. No photo of Devin is in this p
 ### coquitlam-4.webp
 - Credit: Devin Desaulniers
 - What it shows: Coquitlam. The lake in this frame is not named yet.
+
+## Meet Devin photographs
+
+### headshot-bw.webp
+- Credit: Devin Desaulniers
+- What it shows: Black-and-white studio headshot of Devin Desaulniers.
+- Caption on the page: Devin Desaulniers
+- Where: Meet Devin page (portrait).
+
+### games-night-2.webp
+- Credit: Devin Desaulniers
+- What it shows: A board game laid out on a table, with cards, dice, and small figures.
+- Caption on the page: Avid board game person
+- Where: Meet Devin page (offclock).
+
+### cat-balcony.webp
+- Credit: Devin Desaulniers
+- What it shows: A tabby cat lying in the sun on a balcony.
+- Caption on the page: Hanging out with my cat
+- Where: Meet Devin page (offclock).
+
+### hike-turquoise-lake.webp
+- Credit: Devin Desaulniers
+- What it shows: A turquoise lake beside a rocky trail and evergreen forest.
+- Caption on the page: I've done a lot of hikes around BC
+- Where: Meet Devin page (offclock).
+
+### coffee-nemesis.webp
+- Credit: Devin Desaulniers
+- What it shows: A cafe with a long wooden table, pendant lights, and a service counter.
+- Caption on the page: Big coffee advocate
+- Where: Meet Devin page (offclock).
