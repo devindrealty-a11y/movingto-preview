@@ -58,34 +58,99 @@ Checked December 3, 2026.
 - Credit: Devin Desaulniers
 - What it shows: A gravel shore and calm water at Barnet Marine Park, with forested hills across the inlet.
 - Caption on the page: Barnet Marine Park, along the Barnet Highway
-- Where: this guide's home page.
 
 ### headshot-axford.webp
 - Credit: Devin Desaulniers
 - What it shows: Devin Desaulniers in front of the Axford Real Estate logo.
 - Caption on the page: Devin at Axford Real Estate
-- Where: Meet Devin page (portrait).
 
-### games-night-2.webp
+
+## Off the clock gallery
+
+These photographs are on every Meet Devin page. Devin Desaulniers took them.
+
+### Games nights
+#### games-night-1.webp
+- Credit: Devin Desaulniers
+- What it shows: Friends around a table covered with a board game.
+- Caption: I'm an avid board game person
+
+#### games-night-2.webp
 - Credit: Devin Desaulniers
 - What it shows: A board game laid out on a table, with cards, dice, and small figures.
-- Caption on the page: Avid board game person
-- Where: Meet Devin page (offclock).
+- Caption: Games night
 
-### cat-desk.webp
+### My cat and my wife
+#### cat-desk.webp
 - Credit: Devin Desaulniers
 - What it shows: A tabby cat standing on a kitchen counter beside an open laptop.
-- Caption on the page: My cat, my favourite office coworker
-- Where: Meet Devin page (offclock).
+- Caption: My cat, my favourite office coworker
 
-### hike-lake-rock.webp
+#### cat-balcony.webp
 - Credit: Devin Desaulniers
-- What it shows: Devin Desaulniers standing on a rock above a clear green lake, with forested mountains behind.
-- Caption on the page: I've done a lot of hikes around BC
-- Where: Meet Devin page (offclock).
+- What it shows: A tabby cat lying in the sun on a balcony.
+- Caption: Hanging out with my cat
 
-### coffee-nemesis.webp
+#### wedding.webp
+- Credit: Devin Desaulniers
+- What it shows: Devin Desaulniers and his wife on their wedding day.
+- Caption: Me and my wife
+
+### Hiking
+I've done a lot of hikes around BC.
+
+#### hike-boardwalk.webp
+- Credit: Devin Desaulniers
+- What it shows: Two people walking a wooden boardwalk through a meadow of evergreen trees.
+- Caption: Hiking
+
+#### hike-turquoise-lake.webp
+- Credit: Devin Desaulniers
+- What it shows: A turquoise lake beside a rocky trail and evergreen forest.
+- Caption: Hiking
+
+#### hike-boat.webp
+- Credit: Devin Desaulniers
+- What it shows: Devin Desaulniers in a cap, seated on a boat with hikers and packs.
+- Caption: Hiking trip
+
+#### hike-coast-boulder.webp
+- Credit: Devin Desaulniers
+- What it shows: Devin Desaulniers sitting on a boulder among wind-shaped evergreen trees.
+- Caption: Hiking
+
+#### canoe.webp
+- Credit: Devin Desaulniers
+- What it shows: Paddling a canoe along a reedy shore, with forested mountains ahead.
+- Caption: Paddling
+
+### Around town or coffee
+#### pickleball.webp
+- Credit: Devin Desaulniers
+- What it shows: Two people playing pickleball on an outdoor court.
+- Caption: Pickleball with friends
+
+#### fifa-fan-fest.webp
+- Credit: Devin Desaulniers
+- What it shows: Devin Desaulniers with friends at the FIFA Fan Festival in Vancouver.
+- Caption: FIFA Fan Festival Vancouver
+
+#### okanagan-sunset.webp
+- Credit: Devin Desaulniers
+- What it shows: Sunset over a lake and hills in the Okanagan.
+- Caption: The Okanagan is our home away from home.
+
+#### okanagan-hike-view.webp
+- Credit: Devin Desaulniers
+- What it shows: A lake and mountains seen from a rocky overlook in the Okanagan.
+- Caption: The Okanagan is our home away from home.
+
+#### okanagan-lake-view.webp
+- Credit: Devin Desaulniers
+- What it shows: A wide lake and forested hills in the Okanagan.
+- Caption: The Okanagan is our home away from home.
+
+#### coffee-nemesis.webp
 - Credit: Devin Desaulniers
 - What it shows: A cafe with a long wooden table, pendant lights, and a service counter.
-- Caption on the page: Big coffee advocate
-- Where: Meet Devin page (offclock).
+- Caption: Big coffee advocate. My current favourite spots are Nemesis Coffee in Coquitlam and Black Sugar Coffee House in Port Moody.
