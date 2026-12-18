@@ -17,7 +17,10 @@
 <meta property="og:image" content="https://vivirenvancouver.ca/assets/img/lions-gate.webp">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/montserrat-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/styles.css">
+<link rel="stylesheet" href="assets/css/lang-brand.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://vivirenvancouver.ca/index.html", "url": "https://vivirenvancouver.ca/index.html", "name": "Vivir en Vancouver, desde México y América Latina", "description": "Guía para mudarte de México o América Latina al Gran Vancouver. Victor Kuri, REALTOR®, Axford Real Estate, Port Moody.", "inLanguage": "es-MX", "isPartOf": "https://vivirenvancouver.ca/", "dateModified": "2026-12-15"}, {"@type": "RealEstateAgent", "@id": "https://vivirenvancouver.ca/#victor-kuri", "name": "Victor Kuri", "jobTitle": "REALTOR®", "url": "https://vivirenvancouver.ca/", "telephone": "604-754-1103", "email": "victor@axfordrealestate.ca", "address": {"@type": "PostalAddress", "streetAddress": "2326 Clarke St", "addressLocality": "Port Moody", "addressRegion": "BC", "postalCode": "V3H 1Y8", "addressCountry": "CA"}, "parentOrganization": {"@type": "RealEstateAgent", "name": "Axford Real Estate", "telephone": "778-355-0116", "address": {"@type": "PostalAddress", "streetAddress": "2326 Clarke St", "addressLocality": "Port Moody", "addressRegion": "BC", "postalCode": "V3H 1Y8", "addressCountry": "CA"}}, "areaServed": {"@type": "AdministrativeArea", "name": "Greater Vancouver"}, "worksFor": {"@type": "RealEstateAgent", "name": "Axford Real Estate", "telephone": "778-355-0116", "address": {"@type": "PostalAddress", "streetAddress": "2326 Clarke St", "addressLocality": "Port Moody", "addressRegion": "BC", "postalCode": "V3H 1Y8", "addressCountry": "CA"}}, "knowsLanguage": ["en", "es", "pt", "fr"]}]}</script>
 </head>
 <body data-nav="full" data-page="home" data-theme="terra" data-layout="blocks" data-fee="no">
@@ -50,7 +53,7 @@
   <div class="container relocate-grid">
     <div>
       <p class="kicker">Reubicación</p>
-      <h2>Te ayudo a mudarte al Gran Vancouver</h2>
+      <h2>Te acompaño en la mudanza al Gran Vancouver</h2>
       <p>Soy Victor Kuri, REALTOR® en Axford Real Estate. <a href="tel:+17783550116">Oficina 778-355-0116</a> · <a href="tel:+16047541103">604-754-1103</a> · <a href="mailto:victor@axfordrealestate.ca">victor@axfordrealestate.ca</a>.</p>
       <div class="btn-row">
         <a class="btn btn-primary" href="tel:+17783550116">Oficina 778-355-0116</a>
@@ -58,7 +61,7 @@
       </div>
     </div>
     <div>
-      <h3>Pide tu guía gratis</h3>
+      <h3>Solicita tu guía</h3>
       <form class="guide-form form-card" id="guide-form-fields" method="POST" action="https://formsubmit.co/devin@axfordrealestate.ca">
   <div class="form-grid cols-2">
     <div>
@@ -77,8 +80,8 @@
       <input type="hidden" name="site" value="vivirenvancouver.ca">
       <input type="hidden" name="language" value="es-MX">
       <input type="hidden" name="guide" value="Greater Vancouver renter guide (English PDF)">
-      <button class="btn btn-primary" type="submit">Quiero la guía gratis</button>
-      <p class="form-note">Las guías de esta página están en inglés. El formulario envía tu nombre y tu correo para mandarte la guía.</p>
+      <button class="btn btn-primary" type="submit">Solicitar la guía</button>
+      <p class="form-note">Las guías de esta página están en inglés. El formulario envía tu nombre y tu correo para que te enviemos la guía.</p>
       
     </div>
   </div>
@@ -88,8 +91,8 @@
 </aside><header class="blocks-hero"><div class="container blocks-split">
   <div>
     <p class="eyebrow">México y América Latina</p>
-    <h1>Vivir en Vancouver, con los pies en el suelo</h1>
-    <p class="lead">Llegar a otro país es empezar de cero. Otro idioma en los trámites, sin historial de crédito canadiense, sin saber qué barrio te queda de camino al trabajo, y con una fila de papeles que nadie te explica en el aeropuerto.</p>
+    <h1>Vivir en Vancouver con información clara</h1>
+    <p class="lead">Llegar a otro país es empezar de nuevo. Los trámites están en otro idioma, todavía no hay historial de crédito canadiense, el barrio del trabajo no se conoce de antemano y los papeles no se explican en el aeropuerto.</p>
     <div class="btn-row"><a class="btn btn-primary" href="pasos.html">Los pasos para llegar</a><a class="btn btn-outline" href="preguntas.html">Las 10 preguntas</a></div>
   </div>
   <!-- Homepage photo: photos.json hero "lions-gate". Swap that file to change this image. The portrait is separate. -->
@@ -110,15 +113,15 @@
 <p>Soy Victor Kuri, REALTOR® en Axford Real Estate. Crecí en una familia de bienes raíces. Yo mismo emigré a Canadá y renté en un país y una ciudad nuevos. Vivo en Burke Mountain, en Coquitlam, y trabajo en Port Moody. Soy arrendador de mis propias propiedades y también inquilino. Soy ingeniero civil, con una maestría de la UBC en High Performance Buildings, y trabajé en desarrollo y construcción en la Ciudad de México. Hablo inglés, español, portugués y francés.</p>
 <p>El Lower Mainland son trenes, puentes y ciudades que se parecen en el mapa y no se parecen en la vida diaria.</p>
 <p>Tres cosas importan cuando te mudas.</p>
-<p><strong>El problema, dicho claro.</strong> Rentar sin referencias de aquí. Esperar el MSP. Sacar el SIN. Abrir el banco. Anotar a los niños en la escuela del distrito que corresponde a la dirección, no a la que se ve bonita en una foto. El <a href="pasos.html">recorrido de los pasos</a> y la <a href="primeros-30-dias.html">lista de los primeros 30 días</a> van en ese orden.</p>
+<p><strong>Lo que conviene resolver primero.</strong> Rentar sin referencias de aquí. Esperar el MSP. Sacar el SIN. Abrir el banco. Anotar a los niños en la escuela del distrito que corresponde a la dirección, no a la que se ve bien en una foto. El <a href="pasos.html">recorrido de los pasos</a> y la <a href="primeros-30-dias.html">lista de los primeros 30 días</a> van en ese orden.</p>
 <p><strong>La correduría.</strong> Trabajo en Axford Real Estate. La oficina está en 2326 Clarke St, Port Moody, y el teléfono de la oficina es 778-355-0116. El regulador es la <a href="https://www.bcfsa.ca/" rel="noopener">BCFSA</a>. Mi teléfono es <a href="tel:+16047541103">604-754-1103</a> y mi correo es <a href="mailto:victor@axfordrealestate.ca">victor@axfordrealestate.ca</a>.</p>
-<p>Si llegas desde otro país, te busco y te consigo la renta antes de que aterrices. La consulta es por videollamada, en tu horario, en inglés, español, portugués o francés. Voy a las visitas y te recorro el departamento en vivo. Armo la solicitud contigo aunque no tengas historial de crédito en Canadá. Busco en Facebook Marketplace, Craigslist y otras fuentes. A través de Axford Real Estate también llego a rentas de la correduría y a administradores de la oficina. Reviso el contrato y negocio. Te oriento en la mudanza.</p>
+<p>Si llegas desde otro país, busco opciones de renta y te acompaño hasta el contrato, antes de que aterrices. La consulta es por videollamada, en tu horario, en inglés, español, portugués o francés. Voy a las visitas y te muestro el departamento en vivo. Armo la solicitud contigo aunque no tengas historial de crédito en Canadá. Busco en Facebook Marketplace, Craigslist y otras fuentes. A través de Axford Real Estate también llego a rentas de la correduría y a administradores de la oficina. Reviso el contrato y negocio. Te oriento en la mudanza.</p>
 <p>La tarifa del servicio, en dos pagos, está en <a href="reubicacion.html">reubicación</a>.</p>
 <ul class="guide-downloads"><li><a href="assets/guides/victor-kuri-renters-guide.pdf">Guía para inquilinos (en inglés)</a></li><li><a href="assets/guides/victor-kuri-tenant-representation.pdf">Representación para inquilinos (en inglés)</a></li></ul>
-<p><strong>El terreno.</strong> <a href="barrios.html">Barrios</a>, <a href="rentas.html">rentas con fuente y fecha</a>, <a href="clima.html">clima</a> y <a href="costo-de-vida.html">costo de vida</a> sin un presupuesto inventado. Si vas a rentar desde México, lee <a href="rentar-antes.html">rentar antes de llegar</a> y <a href="estafas.html">cómo evitar una estafa</a>. Si vas a comprar, la <a href="comprar.html">página de compra</a> cita la ley federal y la de la provincia.</p>
-<div class="path-grid"><a class="path-card" href="pasos.html"><p class="kicker">Antes de volar</p><h2>Los pasos de la mudanza</h2><p>SIN, MSP, banco, escuela y la renta, en el orden en que de verdad aparecen.</p></a><a class="path-card" href="rentas.html"><p class="kicker">Números con fecha</p><h2>Cuánto piden de renta</h2><p>La cifra de Vancouver que sí tiene fuente, y lo que esa cifra no promete.</p></a><a class="path-card" href="barrios.html"><p class="kicker">El mapa real</p><h2>Barrios del Lower Mainland</h2><p>Tren, puentes y en qué ciudad cae tu dirección. Sin ranking inventado.</p></a><a class="path-card" href="estafas.html"><p class="kicker">Antes de depositar</p><h2>Cómo evitar una estafa</h2><p>Señales de un anuncio falso y qué sí puede cobrarte un arrendador.</p></a><a class="path-card" href="comprar.html"><p class="kicker">Si vas a comprar</p><h2>Comprar siendo recién llegado</h2><p>La prohibición federal, el 20% adicional y el impuesto de especulación, con la ley a la vista.</p></a><a class="path-card" href="reubicacion.html"><p class="kicker">Si quieres ayuda</p><h2>Buscar renta desde lejos</h2><p>Video en vivo, planos, negociación y revisión del contrato. La tarifa está en esa página.</p></a></div>
+<p><strong>El lugar.</strong> <a href="barrios.html">Barrios</a>, <a href="rentas.html">rentas con fuente y fecha</a>, <a href="clima.html">clima</a> y <a href="costo-de-vida.html">costo de vida</a> sin un presupuesto inventado. Si vas a rentar desde México, lee <a href="rentar-antes.html">rentar antes de llegar</a> y <a href="estafas.html">cómo evitar una estafa</a>. Si vas a comprar, la <a href="comprar.html">página de compra</a> cita la ley federal y la de la provincia.</p>
+<div class="path-grid"><a class="path-card" href="pasos.html"><p class="kicker">Antes de volar</p><h2>Los pasos de la mudanza</h2><p>SIN, MSP, banco, escuela y la renta, en el orden en que conviene atenderlos.</p></a><a class="path-card" href="rentas.html"><p class="kicker">Números con fecha</p><h2>Cuánto piden de renta</h2><p>La cifra de Vancouver que tiene fuente, y lo que esa cifra no promete.</p></a><a class="path-card" href="barrios.html"><p class="kicker">El mapa real</p><h2>Barrios del Lower Mainland</h2><p>Tren, puentes y en qué ciudad cae tu dirección. Sin un ranking sin fuente.</p></a><a class="path-card" href="estafas.html"><p class="kicker">Antes de depositar</p><h2>Cómo evitar una estafa</h2><p>Señales de un anuncio falso y qué sí puede cobrarte un arrendador.</p></a><a class="path-card" href="comprar.html"><p class="kicker">Si vas a comprar</p><h2>Comprar siendo recién llegado</h2><p>La prohibición federal, el 20% adicional y el impuesto de especulación, con la ley a la vista.</p></a><a class="path-card" href="reubicacion.html"><p class="kicker">Si quieres ayuda</p><h2>Buscar renta desde lejos</h2><p>Video en vivo, planos, negociación y revisión del contrato. La tarifa está en esa página.</p></a></div>
 <p>Si quieres que alguien vea departamentos contigo por video, hay un <a href="reubicacion.html">servicio de reubicación</a>. La tarifa está en esa página, la pagas tú y no promete un contrato.</p>
-<p>Las <a href="preguntas.html">10 preguntas</a> son el atajo si tienes poco tiempo.</p>
+<p>Las <a href="preguntas.html">10 preguntas</a> son un buen punto de partida si tienes poco tiempo.</p>
   
 </div></section>
 </main>

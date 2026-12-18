@@ -1,0 +1,435 @@
+/* Brand look for the three language sites only.
+   Loaded after styles.css. English city themes never link this file.
+   Colours from Victor Kuri's guide: Pantone 186 C #C8102E, Pantone 432 C #333F48,
+   black headlines, white backgrounds.
+   Montserrat (heavy headings) and Inter (Helvetica-style body) are SIL OFL,
+   self-hosted Latin subsets. Licenses: assets/fonts/Montserrat-OFL.txt and Inter-LICENSE.txt. */
+
+@font-face {
+  font-family: "Montserrat";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/montserrat-700.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Montserrat";
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("../fonts/montserrat-800.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/inter-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Inter";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/inter-400i.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../fonts/inter-600.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/inter-700.woff2") format("woff2");
+}
+
+body[data-theme="terra"],
+body[data-theme="atlantic"],
+body[data-theme="winter"] {
+  --red: #c8102e;
+  --charcoal: #333f48;
+  --blue: #c8102e;
+  --blue-dark: #c8102e;
+  --blue-darker: #9b0c24;
+  --blue-light: #f7f4f4;
+  --blue-50: #fafafa;
+  --paper: #fff;
+  --ink: #000;
+  --text: #333f48;
+  --muted: #333f48;
+  --night: #333f48;
+  --on-night: #fff;
+  --on-night-muted: #e7ecef;
+  --sky: #fff;
+  --focus: #c8102e;
+  --line: #e4e7ea;
+  --line-strong: #c5ccd1;
+  --radius: 18px;
+  --shadow: 0 8px 24px rgba(51, 63, 72, .07);
+  --font-display: "Montserrat", "Avenir Next", "Segoe UI", sans-serif;
+  --font-head: "Montserrat", "Avenir Next", "Segoe UI", sans-serif;
+  --font-body: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  background: #fff;
+  color: #333f48;
+}
+
+body[data-theme="terra"] h1,
+body[data-theme="terra"] h2,
+body[data-theme="terra"] h3,
+body[data-theme="atlantic"] h1,
+body[data-theme="atlantic"] h2,
+body[data-theme="atlantic"] h3,
+body[data-theme="winter"] h1,
+body[data-theme="winter"] h2,
+body[data-theme="winter"] h3 {
+  font-family: "Montserrat", "Avenir Next", sans-serif;
+  font-weight: 800;
+  color: #000;
+  letter-spacing: -.03em;
+}
+
+body[data-theme="terra"] .lead,
+body[data-theme="atlantic"] .lead,
+body[data-theme="winter"] .lead { color: #333f48; }
+
+body[data-theme="terra"] a,
+body[data-theme="atlantic"] a,
+body[data-theme="winter"] a { color: #c8102e; }
+body[data-theme="terra"] a:hover,
+body[data-theme="atlantic"] a:hover,
+body[data-theme="winter"] a:hover { color: #9b0c24; }
+body[data-theme="terra"] .nav-links > a,
+body[data-theme="atlantic"] .nav-links > a,
+body[data-theme="winter"] .nav-links > a,
+body[data-theme="terra"] .nav-drop-btn,
+body[data-theme="atlantic"] .nav-drop-btn,
+body[data-theme="winter"] .nav-drop-btn,
+body[data-theme="terra"] .nav-drop-panel a,
+body[data-theme="atlantic"] .nav-drop-panel a,
+body[data-theme="winter"] .nav-drop-panel a,
+body[data-theme="terra"] .bb-contact a,
+body[data-theme="atlantic"] .bb-contact a,
+body[data-theme="winter"] .bb-contact a,
+body[data-theme="terra"] .header-call,
+body[data-theme="atlantic"] .header-call,
+body[data-theme="winter"] .header-call {
+  color: #000;
+}
+body[data-theme="terra"] .nav-links > a:hover,
+body[data-theme="atlantic"] .nav-links > a:hover,
+body[data-theme="winter"] .nav-links > a:hover,
+body[data-theme="terra"] .nav-drop-btn:hover,
+body[data-theme="atlantic"] .nav-drop-btn:hover,
+body[data-theme="winter"] .nav-drop-btn:hover,
+body[data-theme="terra"] .nav-links > a[aria-current="page"],
+body[data-theme="atlantic"] .nav-links > a[aria-current="page"],
+body[data-theme="winter"] .nav-links > a[aria-current="page"],
+body[data-theme="terra"] .bb-contact a:hover,
+body[data-theme="atlantic"] .bb-contact a:hover,
+body[data-theme="winter"] .bb-contact a:hover {
+  color: #c8102e;
+}
+
+body[data-theme="terra"] .site-header,
+body[data-theme="atlantic"] .site-header,
+body[data-theme="winter"] .site-header {
+  border-top: 4px solid #c8102e;
+  box-shadow: 0 1px 0 #e4e7ea;
+}
+body[data-theme="terra"] .brokerage-bar,
+body[data-theme="atlantic"] .brokerage-bar,
+body[data-theme="winter"] .brokerage-bar {
+  background: #fff;
+  border-bottom: 1px solid #e4e7ea;
+  color: #333f48;
+}
+body[data-theme="terra"] .brand-name .b,
+body[data-theme="atlantic"] .brand-name .b,
+body[data-theme="winter"] .brand-name .b { color: #000; }
+body[data-theme="terra"] .brand-name .g,
+body[data-theme="atlantic"] .brand-name .g,
+body[data-theme="winter"] .brand-name .g,
+body[data-theme="terra"] .brand-sub,
+body[data-theme="atlantic"] .brand-sub,
+body[data-theme="winter"] .brand-sub { color: #333f48; }
+body[data-theme="terra"] .bb-contact a:hover,
+body[data-theme="atlantic"] .bb-contact a:hover,
+body[data-theme="winter"] .bb-contact a:hover { color: #c8102e; }
+
+body[data-theme="terra"] .btn,
+body[data-theme="atlantic"] .btn,
+body[data-theme="winter"] .btn {
+  border-radius: 999px;
+  letter-spacing: .01em;
+}
+body[data-theme="terra"] .btn-primary,
+body[data-theme="atlantic"] .btn-primary,
+body[data-theme="winter"] .btn-primary {
+  background: #c8102e;
+  border-color: #c8102e;
+  color: #fff;
+}
+body[data-theme="terra"] .btn-primary:hover,
+body[data-theme="atlantic"] .btn-primary:hover,
+body[data-theme="winter"] .btn-primary:hover {
+  background: #9b0c24;
+  border-color: #9b0c24;
+  color: #fff;
+}
+body[data-theme="terra"] .btn-outline,
+body[data-theme="atlantic"] .btn-outline,
+body[data-theme="winter"] .btn-outline {
+  background: #fff;
+  color: #000;
+  border-color: #333f48;
+}
+body[data-theme="terra"] .btn-outline:hover,
+body[data-theme="atlantic"] .btn-outline:hover,
+body[data-theme="winter"] .btn-outline:hover {
+  background: #333f48;
+  border-color: #333f48;
+  color: #fff;
+}
+
+body[data-theme="terra"] .eyebrow,
+body[data-theme="atlantic"] .eyebrow,
+body[data-theme="winter"] .eyebrow,
+body[data-theme="terra"] .kicker,
+body[data-theme="atlantic"] .kicker,
+body[data-theme="winter"] .kicker,
+body[data-theme="terra"] .page-hero .eyebrow,
+body[data-theme="atlantic"] .page-hero .eyebrow,
+body[data-theme="winter"] .page-hero .eyebrow,
+body[data-theme="terra"] .blocks-hero .eyebrow,
+body[data-theme="atlantic"] .ledger-hero .eyebrow,
+body[data-theme="winter"] .winter-hero .eyebrow {
+  display: inline-block;
+  margin: 0 0 .85em;
+  padding: 5px 12px;
+  background: #c8102e;
+  color: #fff;
+  border-radius: 999px;
+  letter-spacing: .12em;
+  line-height: 1.3;
+}
+body[data-theme="terra"] .eyebrow::before,
+body[data-theme="atlantic"] .eyebrow::before,
+body[data-theme="winter"] .eyebrow::before { content: none; }
+
+body[data-theme="terra"] .path-card,
+body[data-theme="atlantic"] .path-card,
+body[data-theme="winter"] .path-card,
+body[data-theme="terra"] .name-card,
+body[data-theme="atlantic"] .name-card,
+body[data-theme="winter"] .name-card,
+body[data-theme="terra"] .form-card,
+body[data-theme="atlantic"] .form-card,
+body[data-theme="winter"] .form-card,
+body[data-theme="terra"] .victor-card,
+body[data-theme="atlantic"] .victor-card,
+body[data-theme="winter"] .victor-card {
+  border-radius: 18px;
+  border: 1px solid #e4e7ea;
+  box-shadow: 0 8px 24px rgba(51, 63, 72, .07);
+}
+body[data-theme="terra"] .victor-card,
+body[data-theme="atlantic"] .victor-card,
+body[data-theme="winter"] .victor-card { padding: 18px; }
+body[data-theme="terra"] a.path-card:hover,
+body[data-theme="atlantic"] a.path-card:hover,
+body[data-theme="winter"] a.path-card:hover { border-color: #c8102e; }
+body[data-theme="terra"] .path-card h2,
+body[data-theme="atlantic"] .path-card h2,
+body[data-theme="winter"] .path-card h2 {
+  font-size: 1.35rem;
+  letter-spacing: -.02em;
+}
+
+body[data-theme="terra"] .figure img,
+body[data-theme="atlantic"] .figure img,
+body[data-theme="winter"] .figure img,
+body[data-theme="terra"] .tile img,
+body[data-theme="atlantic"] .tile img,
+body[data-theme="winter"] .tile img,
+body[data-theme="terra"] .portrait img,
+body[data-theme="atlantic"] .portrait img,
+body[data-theme="winter"] .portrait img,
+body[data-theme="terra"] .blocks-split img,
+body[data-theme="atlantic"] .ledger-split img,
+body[data-theme="winter"] .photo-band img {
+  border-radius: 16px;
+}
+body[data-theme="terra"] .photo-band,
+body[data-theme="atlantic"] .photo-band,
+body[data-theme="winter"] .photo-band {
+  max-width: calc(var(--max) + 2 * var(--gutter));
+  margin: 8px auto 0;
+  padding: 0 var(--gutter);
+  background: transparent;
+}
+
+body[data-theme="terra"] .section--paper,
+body[data-theme="atlantic"] .section--paper,
+body[data-theme="winter"] .section--paper,
+body[data-theme="atlantic"][data-layout="ledger"] { background: #fff; }
+
+body[data-theme="terra"] .relocate-hook,
+body[data-theme="atlantic"] .relocate-hook,
+body[data-theme="winter"] .relocate-hook,
+body[data-theme="terra"] .relocate-bar,
+body[data-theme="atlantic"] .relocate-bar,
+body[data-theme="winter"] .relocate-bar {
+  background: #333f48;
+  color: #fff;
+  border: 0;
+}
+body[data-theme="terra"] .relocate-hook h2,
+body[data-theme="atlantic"] .relocate-hook h2,
+body[data-theme="winter"] .relocate-hook h2,
+body[data-theme="terra"] .relocate-hook h3,
+body[data-theme="atlantic"] .relocate-hook h3,
+body[data-theme="winter"] .relocate-hook h3,
+body[data-theme="terra"] .relocate-bar p,
+body[data-theme="atlantic"] .relocate-bar p,
+body[data-theme="winter"] .relocate-bar p,
+body[data-theme="terra"] .relocate-bar strong,
+body[data-theme="atlantic"] .relocate-bar strong,
+body[data-theme="winter"] .relocate-bar strong { color: #fff; }
+body[data-theme="terra"] .relocate-hook p,
+body[data-theme="atlantic"] .relocate-hook p,
+body[data-theme="winter"] .relocate-hook p { color: #f3f5f6; }
+body[data-theme="terra"] .relocate-hook .form-card,
+body[data-theme="atlantic"] .relocate-hook .form-card,
+body[data-theme="winter"] .relocate-hook .form-card { color: #333f48; }
+body[data-theme="terra"] .relocate-hook .form-card label,
+body[data-theme="atlantic"] .relocate-hook .form-card label,
+body[data-theme="winter"] .relocate-hook .form-card label { color: #000; }
+body[data-theme="terra"] .relocate-hook .form-note,
+body[data-theme="atlantic"] .relocate-hook .form-note,
+body[data-theme="winter"] .relocate-hook .form-note { color: #333f48; }
+body[data-theme="terra"] .relocate-hook .btn-outline,
+body[data-theme="atlantic"] .relocate-hook .btn-outline,
+body[data-theme="winter"] .relocate-hook .btn-outline {
+  background: transparent;
+  color: #fff;
+  border-color: rgba(255, 255, 255, .75);
+}
+body[data-theme="terra"] .relocate-hook .btn-outline:hover,
+body[data-theme="atlantic"] .relocate-hook .btn-outline:hover,
+body[data-theme="winter"] .relocate-hook .btn-outline:hover {
+  background: #fff;
+  color: #333f48;
+  border-color: #fff;
+}
+
+body[data-theme="terra"] .fee-banner,
+body[data-theme="atlantic"] .fee-banner,
+body[data-theme="winter"] .fee-banner {
+  background: #333f48;
+  color: #fff;
+  border-radius: 18px;
+}
+body[data-theme="terra"] .fee-banner h2,
+body[data-theme="atlantic"] .fee-banner h2,
+body[data-theme="winter"] .fee-banner h2,
+body[data-theme="terra"] .fee-banner p,
+body[data-theme="atlantic"] .fee-banner p,
+body[data-theme="winter"] .fee-banner p { color: #fff; }
+
+body[data-theme="winter"] .page-hero {
+  background: #333f48;
+  color: #fff;
+}
+body[data-theme="winter"] .page-hero h1,
+body[data-theme="winter"] .page-hero h2,
+body[data-theme="winter"] .page-hero .lead,
+body[data-theme="winter"] .winter-hero h1,
+body[data-theme="winter"] .winter-hero .lead { color: #fff; }
+body[data-theme="winter"] .page-hero .crumbs,
+body[data-theme="winter"] .page-hero .crumbs a { color: #f3f5f6; }
+body[data-theme="winter"] .winter-scrim {
+  background: linear-gradient(to top, rgba(51, 63, 72, .94) 0%, rgba(51, 63, 72, .62) 46%, rgba(51, 63, 72, .16) 100%);
+}
+body[data-theme="winter"] .gold-rule {
+  height: 3px;
+  width: 72px;
+  background: #c8102e;
+  border: 0;
+}
+body[data-theme="winter"] .site-header { border-bottom-color: #e4e7ea; }
+
+body[data-theme="terra"] .site-footer a,
+body[data-theme="atlantic"] .site-footer a,
+body[data-theme="winter"] .site-footer a,
+body[data-theme="terra"] .relocate-hook a:not(.btn),
+body[data-theme="atlantic"] .relocate-hook a:not(.btn),
+body[data-theme="winter"] .relocate-hook a:not(.btn),
+body[data-theme="terra"] .relocate-bar a:not(.btn),
+body[data-theme="atlantic"] .relocate-bar a:not(.btn),
+body[data-theme="winter"] .relocate-bar a:not(.btn),
+body[data-theme="winter"] .page-hero a,
+body[data-theme="winter"] .winter-hero a:not(.btn) { color: #fff; }
+body[data-theme="terra"] .site-footer a:hover,
+body[data-theme="atlantic"] .site-footer a:hover,
+body[data-theme="winter"] .site-footer a:hover { color: #fff; }
+
+body[data-theme="terra"] .fine-print,
+body[data-theme="atlantic"] .fine-print,
+body[data-theme="winter"] .fine-print,
+body[data-theme="terra"] .site-footer .fine-print a,
+body[data-theme="atlantic"] .site-footer .fine-print a,
+body[data-theme="winter"] .site-footer .fine-print a,
+body[data-theme="terra"] .fb-sub,
+body[data-theme="atlantic"] .fb-sub,
+body[data-theme="winter"] .fb-sub { color: #e7ecef; }
+body[data-theme="terra"] .footer-h,
+body[data-theme="atlantic"] .footer-h,
+body[data-theme="winter"] .footer-h { color: #fff; }
+
+body[data-theme="terra"] .preview-ribbon,
+body[data-theme="atlantic"] .preview-ribbon,
+body[data-theme="winter"] .preview-ribbon {
+  background: #333f48;
+  color: #fff;
+}
+
+body[data-theme="terra"] :focus-visible,
+body[data-theme="atlantic"] :focus-visible,
+body[data-theme="winter"] :focus-visible {
+  outline: 3px solid #c8102e;
+  outline-offset: 3px;
+}
+body[data-theme="terra"] .site-footer :focus-visible,
+body[data-theme="atlantic"] .site-footer :focus-visible,
+body[data-theme="winter"] .site-footer :focus-visible,
+body[data-theme="terra"] .relocate-hook :focus-visible,
+body[data-theme="atlantic"] .relocate-hook :focus-visible,
+body[data-theme="winter"] .relocate-hook :focus-visible,
+body[data-theme="terra"] .relocate-bar :focus-visible,
+body[data-theme="atlantic"] .relocate-bar :focus-visible,
+body[data-theme="winter"] .relocate-bar :focus-visible,
+body[data-theme="terra"] .fee-banner :focus-visible,
+body[data-theme="atlantic"] .fee-banner :focus-visible,
+body[data-theme="winter"] .fee-banner :focus-visible,
+body[data-theme="winter"] .winter-hero :focus-visible,
+body[data-theme="winter"] .page-hero :focus-visible {
+  outline-color: #fff;
+}
+
+body[data-theme="terra"] .checklist li::before,
+body[data-theme="atlantic"] .checklist li::before,
+body[data-theme="winter"] .checklist li::before { background: #c8102e; }
+
+body[data-theme="terra"] .pt-note,
+body[data-theme="atlantic"] .pt-note,
+body[data-theme="winter"] .pt-note {
+  background: #fff;
+  border: 1px solid #e4e7ea;
+  border-left: 4px solid #c8102e;
+  border-radius: 12px;
+}
