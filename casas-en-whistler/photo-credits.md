@@ -1,8 +1,8 @@
 # Créditos de las fotos — Casas en Whistler
 
-Fotografías reales de Whistler, de Wikimedia Commons, redimensionadas a WebP.
+Fotografías reales de Whistler, redimensionadas a WebP. Las de Wikimedia Commons tienen licencia libre. La foto de esquí es de Victor Kuri.
 
-Revisado el 13 de diciembre de 2026.
+Revisado el 18 de diciembre de 2026.
 
 ## christmas-lights.webp
 
@@ -28,13 +28,11 @@ Revisado el 13 de diciembre de 2026.
 - Licencia: CC BY 2.0 — https://creativecommons.org/licenses/by/2.0/
 - Tamaño en el sitio: 1600 × 411
 
-## big-timber.webp
+## victor-esqui.webp
 
-- Qué muestra: la pista Big Timber, en Whistler Creekside
-- Fotógrafa: Ruth Hartnup
-- Fuente: https://commons.wikimedia.org/wiki/File:Big_Timber_ski_run,_Whistler_Creekside_(26501587447).jpg
-- Licencia: CC BY 2.0 — https://creativecommons.org/licenses/by/2.0/
-- Tamaño en el sitio: 1600 × 1200
+- Qué muestra: Victor Kuri esquiando, con casco naranja.
+- Foto de Victor Kuri. No es una fotografía de Wikimedia Commons.
+- Tamaño en el sitio: 1079 × 1079
 
 ## peak-to-peak.webp
 
